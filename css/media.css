@@ -1,0 +1,20 @@
+@media (max-width: 576px) {
+    .sinin_pag .container {
+        padding: 10px; 
+         width:80%;
+    }
+
+    .sinin_pag input.form-control {
+        font-size: 14px; 
+    }
+
+    .sinin_pag h3 {
+        font-size: 24px; 
+    }
+
+    .sinin_pag .sign_btn {
+        font-size: 14px;
+        padding: 8px 0; 
+    }
+}
+

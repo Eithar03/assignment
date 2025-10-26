@@ -1,0 +1,55 @@
+h3{
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    font-size: 40px;
+    color: #17a2b8;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #24353f;
+    margin: 0;
+}
+
+button {
+    font-weight: bold;
+    background: #24353f;
+    color: white;
+}
+
+
+
+p {
+    color: white;
+}
+
+.sinin_pag {
+    width: 70%;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+nav {
+    background-color: #24353f;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8);
+}
+
+.navbar .navbar-brand {
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    transition: all ;
+}
+a:hover{
+    text-decoration: underline;
+}

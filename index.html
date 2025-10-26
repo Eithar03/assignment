@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <div class="sinin_pag p-sm-5">
+        <div class="container">
+            <div class="row d-flex flex-column justify-content-center align-items-center">
+                <div class="col-sm-12 col-md-4c ol-l-6 col-xl-8">
+                    <h3 class="text-center mb-3">Smart Login System</h3>
+                    <form id="registerForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="regName" placeholder="Enter your name" />
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="regEmail" placeholder="Enter your email" />
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="password" class="form-control" id="regPassword"
+                                placeholder="Enter your password" />
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 sign_btn">
+                            Sign Up
+                        </button>
+                    </form>
+                    <p class="text-center mt-3">
+                        Already have an account? <a href="login.html">Signin</a>
+                    </p>
+                    <p id="regMsg" class="text-danger text-center mt-2"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
